@@ -1,2 +1,2 @@
 # Python-Fundamentals
-Python Fundamentals Internship Task - Basic Python Programs
+A beginner-friendly Python Fundamentals project covering essential Python concepts, including variables, data types, operators, conditional statements, loops, data structures, and basic programming problems. This project includes practical coding examples, exercises, and hands-on implementations to strengthen problem-solving and programming skills. Developed as part of a Python Programming Internship to gain practical knowledge of Python and build a strong foundation in programming.
